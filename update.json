@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":178,\"versionName\":\"0.1.178\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.178-178.apk\",\"size\":13866123,\"sha256\":\"3297992ef7876b48fa249e01a15dcc04ad76045234c4eec7ab12b85cdab2b269\",\"notes\":[\"顶部图标大了一圈，长按会在图标下方显示功能名（入口：首页 → 右上角日历/报表、报表页 → 右上角筛选）\",\"讯飞密钥改成打码显示，点一下可以看全并复制（入口：设置 → 语音记账）\",\"从抽屉进「上岸」「预算」再返回时，抽屉保持展开，可以直接点下一项（入口：首页 → 左侧抽屉）\",\"页面左右切换放慢了、推动幅度更大，能看出是从右侧推进来的（入口：首页 → 抽屉 → 预算）\",\"年月报表切换时，收支那四个数字不再先闪成 0.00 再跳回真值（入口：底部报表 → 月/年）\"],\"builtAt\":\"2026-12-06T10:48:40.500Z\"}",
-  "sig": "v/Lrbg0pV0ZQG4YjCyyR8Z7TbSzTbWnYcw2FGH4c1d9qa6c38NsB4iaQqbiRZ7+fOqY7QCFo6vkAl/lyG2T4Bg=="
+  "payload": "{\"versionCode\":179,\"versionName\":\"0.1.179\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.179-179.apk\",\"size\":13866487,\"sha256\":\"8264771b9244ac59954051f782804b4090223d03ee5a1a331b4a8b3f6ebb6111\",\"notes\":[\"点抽屉里的功能不再先闪一下首页：抽屉瞬间收起，新页面同时推上来（入口：首页 → 左侧抽屉）\",\"长按图标出的气泡改成停 3 秒再消失，松手不会立刻没（入口：首页 → 右上角日历/报表）\",\"月报表「每日统计」标题改成居中，和其他两张卡对齐（入口：底部报表 → 月）\"],\"builtAt\":\"2026-12-06T11:13:16.541Z\"}",
+  "sig": "nUSBDBtt2GmHgDFJ/x3U8Xo4bg7u1KRT/w2j9vCsTUNt3B6ketXVLMLP53fLlaIB7HuR50FdesUuvWtPJ3GAuA=="
 }
