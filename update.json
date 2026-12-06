@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":181,\"versionName\":\"0.1.181\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.181-181.apk\",\"size\":13866651,\"sha256\":\"517aa3ccbc58f29ba097182ee3badbc9f5387c8fcea2f705a177a07505de4f55\",\"notes\":[\"点抽屉里的功能后，被推走的是抽屉本身而不是首页，切换过程不再闪一下首页（入口：首页 → 左侧抽屉 → 预算/上岸/设置）\",\"页面推入时，被推走的旧页面随进度压暗、新页面左侧带圆角，两层的前后关系更清楚\"],\"builtAt\":\"2026-12-06T13:13:35.648Z\"}",
-  "sig": "S+rV+L3gE+8V5JR99VEwoYxozpHmXBVCEuYeAIMei+iKofUosyBWtg2YTAAIePSH35yjB3dTSn/lMd3zmudE4w=="
+  "payload": "{\"versionCode\":182,\"versionName\":\"0.1.182\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.182-182.apk\",\"size\":13866711,\"sha256\":\"1661d30e7e126ace5142df7c3a1545fd99aa2dc4873518700014f0ce4ded5bc0\",\"notes\":[\"第一次从抽屉进二级页面时，抽屉、首页、新页面不会再同时出现（入口：首页 → 左侧抽屉 → 预算/上岸/设置）\",\"页面推入的时长和缓动改成与参考实现一致，收尾更长更顺\"],\"builtAt\":\"2026-12-06T14:19:31.398Z\"}",
+  "sig": "Jv9L8uZsU2hF8TaxxCQywpVUTp8g8GJpOal/Q2HKN3EvvZFsoqX5LHgW5qlxE2tGNqxBUxWg44Cy6I7saEKq1Q=="
 }
