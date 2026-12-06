@@ -1,6 +1,14 @@
 {
-  "latest": "apk/moneybook-0.1.180-180.apk",
+  "latest": "apk/moneybook-0.1.181-181.apk",
   "versions": [
+    {
+      "versionCode": 181,
+      "versionName": "0.1.181",
+      "file": "apk/moneybook-0.1.181-181.apk",
+      "size": 13866651,
+      "sha256": "517aa3ccbc58f29ba097182ee3badbc9f5387c8fcea2f705a177a07505de4f55",
+      "builtAt": "2026-12-06T13:13:35.558Z"
+    },
     {
       "versionCode": 180,
       "versionName": "0.1.180",
@@ -72,14 +80,6 @@
       "size": 13863351,
       "sha256": "a20792aa5f8f5a1974161f9713bfbd3772a1c88445e68a9629e62617fe4a1a6e",
       "builtAt": "2026-12-06T08:02:46.291Z"
-    },
-    {
-      "versionCode": 109,
-      "versionName": "0.1.109",
-      "file": "apk/moneybook-0.1.109-109.apk",
-      "size": 13773605,
-      "sha256": "8f56de05f04399ca8214427ee61be165f38f06ec0ae11114082c4235468e910a",
-      "builtAt": "2026-11-13T15:39:44.357Z"
     }
   ]
 }

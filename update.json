@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":180,\"versionName\":\"0.1.180\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.180-180.apk\",\"size\":13866431,\"sha256\":\"69a2cafc1d26d29f815f41ac1befca78d8f963f12273f7bf72583c1d217098f1\",\"notes\":[\"页面切换改成整屏推入：新页面从右边整个推进来、旧页面被推走，不再\\\"淡进来一块\\\"（入口：首页 → 左侧抽屉 → 预算/上岸/设置）\"],\"builtAt\":\"2026-12-06T11:38:34.546Z\"}",
-  "sig": "g6t7QBu38JPiJg6pQ8hvS3AEDbbTZUwVASOYgwpfVlGHg8MKrOp8cNU0LdVoJju60tkt+Yls6wglkoO16+z7Tw=="
+  "payload": "{\"versionCode\":181,\"versionName\":\"0.1.181\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.181-181.apk\",\"size\":13866651,\"sha256\":\"517aa3ccbc58f29ba097182ee3badbc9f5387c8fcea2f705a177a07505de4f55\",\"notes\":[\"点抽屉里的功能后，被推走的是抽屉本身而不是首页，切换过程不再闪一下首页（入口：首页 → 左侧抽屉 → 预算/上岸/设置）\",\"页面推入时，被推走的旧页面随进度压暗、新页面左侧带圆角，两层的前后关系更清楚\"],\"builtAt\":\"2026-12-06T13:13:35.648Z\"}",
+  "sig": "S+rV+L3gE+8V5JR99VEwoYxozpHmXBVCEuYeAIMei+iKofUosyBWtg2YTAAIePSH35yjB3dTSn/lMd3zmudE4w=="
 }
