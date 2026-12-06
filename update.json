@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":177,\"versionName\":\"0.1.177\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.177-177.apk\",\"size\":13864227,\"sha256\":\"b3a977b4dad865e02c836926d408d5ecfced56365c929f6819c308bd751676ba\",\"notes\":[\"列表里的记账金额恢复原来的醒目红色，不再变淡（入口：首页 → 账单列表）\"],\"builtAt\":\"2026-12-06T10:07:24.155Z\"}",
-  "sig": "u9VmcIxI7AL4vb0sDGk8DnhKY5izlDvxKEAS17WGeXuVRpBLZ4H3l/CtvcRLQGSwVglHSA8G/S6peGciUyNjtw=="
+  "payload": "{\"versionCode\":178,\"versionName\":\"0.1.178\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.178-178.apk\",\"size\":13866123,\"sha256\":\"3297992ef7876b48fa249e01a15dcc04ad76045234c4eec7ab12b85cdab2b269\",\"notes\":[\"顶部图标大了一圈，长按会在图标下方显示功能名（入口：首页 → 右上角日历/报表、报表页 → 右上角筛选）\",\"讯飞密钥改成打码显示，点一下可以看全并复制（入口：设置 → 语音记账）\",\"从抽屉进「上岸」「预算」再返回时，抽屉保持展开，可以直接点下一项（入口：首页 → 左侧抽屉）\",\"页面左右切换放慢了、推动幅度更大，能看出是从右侧推进来的（入口：首页 → 抽屉 → 预算）\",\"年月报表切换时，收支那四个数字不再先闪成 0.00 再跳回真值（入口：底部报表 → 月/年）\"],\"builtAt\":\"2026-12-06T10:48:40.500Z\"}",
+  "sig": "v/Lrbg0pV0ZQG4YjCyyR8Z7TbSzTbWnYcw2FGH4c1d9qa6c38NsB4iaQqbiRZ7+fOqY7QCFo6vkAl/lyG2T4Bg=="
 }
