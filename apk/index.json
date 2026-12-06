@@ -1,6 +1,14 @@
 {
-  "latest": "apk/moneybook-0.1.174-174.apk",
+  "latest": "apk/moneybook-0.1.175-175.apk",
   "versions": [
+    {
+      "versionCode": 175,
+      "versionName": "0.1.175",
+      "file": "apk/moneybook-0.1.175-175.apk",
+      "size": 13863987,
+      "sha256": "7368f4ae7381d8da83322a91a1a384ebfd873d212e47f8fe6785b87badf240ae",
+      "builtAt": "2026-12-06T08:23:28.312Z"
+    },
     {
       "versionCode": 174,
       "versionName": "0.1.174",
