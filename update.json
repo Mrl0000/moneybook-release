@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":109,\"versionName\":\"0.1.109\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.109-109.apk\",\"size\":13773605,\"sha256\":\"8f56de05f04399ca8214427ee61be165f38f06ec0ae11114082c4235468e910a\",\"notes\":[\"修复发版后「检查更新」检测不到新版本：更新清单先直连、再走加速镜像，每个地址都有独立超时（入口：关于 → 当前版本）\",\"某个加速镜像连上却不回包时不再卡住整次检查，会自动换下一个地址\",\"检查失败时会写明试了几个地址、各自什么原因，不再静默显示「已是最新」\"],\"builtAt\":\"2026-11-13T15:39:39.199Z\"}",
-  "sig": "/HsGMMflPoDLqtVIAa0bqM4KCo22UOK5wab9GsZQcLr1GuY2Kyc/f0UGaGNjK1jP2f5Zf2sGP74wCFcniA4Kfw=="
+  "payload": "{\"versionCode\":172,\"versionName\":\"0.1.172\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.172-172.apk\",\"size\":13863351,\"sha256\":\"a20792aa5f8f5a1974161f9713bfbd3772a1c88445e68a9629e62617fe4a1a6e\",\"notes\":[\"应用内更新恢复了：这一版起在「关于 → 当前版本」点「检查更新」能直接下载安装新版本（入口：关于 → 当前版本）\",\"手册里「App 内暂不检查更新」的说法错了，已改正\"],\"builtAt\":\"2026-12-06T08:02:46.393Z\"}",
+  "sig": "b0EVp59N8c2QJ/jpDNsfzCKGN0+MYXJsHow12laob3myv90wNOyqmO2wRjfXogVJjrdpatzQ+2QDbwQq4HhuHw=="
 }
