@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":176,\"versionName\":\"0.1.176\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.176-176.apk\",\"size\":13864159,\"sha256\":\"55724445c80f6ea47ea9b534292910554520dae6c684714152e8b9124c145dad\",\"notes\":[\"全局 UI 升级（第一批）：卡片圆角收小一档、首页每日汇总移进卡片、日期字号和分类名一致（入口：首页 → 账单列表）\",\"字号整体上调一档，列表里的金额改淡，首页大数字保持醒目（入口：首页 → 账单列表）\"],\"builtAt\":\"2026-12-06T09:34:14.148Z\"}",
-  "sig": "nzrcvJgVRZKX54AizTJYbsbYNvKFsyCsYgcD6bCZ/YyKarEjNhegGx313cV6Eg6AQM8Zs2oCx/RML35zBf6SKQ=="
+  "payload": "{\"versionCode\":177,\"versionName\":\"0.1.177\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.177-177.apk\",\"size\":13864227,\"sha256\":\"b3a977b4dad865e02c836926d408d5ecfced56365c929f6819c308bd751676ba\",\"notes\":[\"列表里的记账金额恢复原来的醒目红色，不再变淡（入口：首页 → 账单列表）\"],\"builtAt\":\"2026-12-06T10:07:24.155Z\"}",
+  "sig": "u9VmcIxI7AL4vb0sDGk8DnhKY5izlDvxKEAS17WGeXuVRpBLZ4H3l/CtvcRLQGSwVglHSA8G/S6peGciUyNjtw=="
 }
