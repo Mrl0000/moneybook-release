@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":173,\"versionName\":\"0.1.173\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.173-173.apk\",\"size\":13863439,\"sha256\":\"d6af3ad26df7a3129a327ead89e60dab1b1f5f91b74ba2c26d1d8008d9419882\",\"notes\":[\"语音备注不再留\\\"个/的\\\"这类残渣：说「买了个奇怪的东西 88」备注是「奇怪的东西」（入口：首页 → 底栏「记一笔」长按）\"],\"builtAt\":\"2026-12-06T08:06:47.484Z\"}",
-  "sig": "dwY6qykLzs2/g0H9LzsAk2SbyCkFnlTuNpOhAvVrWPAGNnNYUjJJG70ykbBzSGSArWU0ZrjGd3jipYUzwo3WSQ=="
+  "payload": "{\"versionCode\":174,\"versionName\":\"0.1.174\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.174-174.apk\",\"size\":13863867,\"sha256\":\"9e74a48927a4eae25c95b53c63f86dfdc7d434fb6d2b4f04504f258d4e71e5e7\",\"notes\":[\"修「下载到 100% 就不动了、不弹安装界面」：校验进度看得见，安装界面没起来也能点「再装一次」（入口：关于 → 当前版本）\"],\"builtAt\":\"2026-12-06T08:21:40.396Z\"}",
+  "sig": "6RXzpvHIDUR9sXly/Nx186wbuVJoB8TkuTP0JJMd4zu6mb5sFI5W9g8OAQhfk0J26F17EIqfVNg79rhnEoSLVg=="
 }
