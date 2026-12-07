@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":183,\"versionName\":\"0.1.183\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.183-183.apk\",\"size\":13867633,\"sha256\":\"2f3c1814c78fb4fafccbf6930c2c60cf41306f99e1887cb3441d1c7665b66f79\",\"notes\":[\"月报表和年报表互切时不再先闪一下空白：切过去的第一帧就是完整数据（入口：底部「报表」→ 顶部「月 / 年」）\"],\"builtAt\":\"2026-12-06T15:13:27.722Z\"}",
-  "sig": "WdlQ03GiQKvtPeQbBfP4ExGfy7BijcYQ06qK1vw1ggrvVZ4h5J4+eDMOiI/l8SpQaoGIqE8JojvSvEKkw1pjSg=="
+  "payload": "{\"versionCode\":185,\"versionName\":\"0.1.185\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.185-185.apk\",\"size\":13867805,\"sha256\":\"d38bb2afdd72e675d2d2a146844272af579470277a85f46d7192aa51b8f826d6\",\"notes\":[\"换了一把更新签名密钥，在线更新通道恢复。⚠️ 这一版需要手动安装一次（装完之后才能收到后续版本的自动更新）\"],\"builtAt\":\"2026-12-07T02:58:17.016Z\"}",
+  "sig": "2vOmoGjV8ufZCSIHPrYW4m5iQBuYCeH1PcYP2Aa+1EoX0JDVD4u8bvZ+r9k8IPz9bqe8STQX/9AoPhHaU9i0pA=="
 }
