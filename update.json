@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":193,\"versionName\":\"0.1.193\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.193-193.apk\",\"size\":13892039,\"sha256\":\"882c9620761480ccd9620566c38b962d0bbe82495c4b088f077fd62f6930cdc3\",\"notes\":[\"桌面快捷方式「语音记账」改成直接进入全屏录音页：点一下就能说，说完就地出结果，不再经过首页\",\"关掉语音弹层后底部还挂着录音状态、要再按一次返回的问题\"],\"builtAt\":\"2026-12-08T09:38:56.415Z\"}",
-  "sig": "k+wVb4XOq8wyzXCNNlRjKpzaKVEyeXEl6nUghaUNIINkEMjKSN709/pBZJCRdKqI2k0JYGmWQh9J1CburHALIw=="
+  "payload": "{\"versionCode\":194,\"versionName\":\"0.1.194\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.194-194.apk\",\"size\":13892387,\"sha256\":\"397745926935093045e9f411d7eda5544389ebe75efff8d3b57a78119f117443\",\"notes\":[\"全屏录音页点「说完了」不再卡在「正在识别…」\",\"全屏录音页排版修正：按钮上移不再贴屏幕底，结果卡不再撑满整屏留大片空白；结果里新增一行「听到：原文」，方便判断是听错了还是理解错了\"],\"builtAt\":\"2026-12-08T09:55:50.621Z\"}",
+  "sig": "1UNJRiVpDsvrT1CFrJMMaz2QOFUxh+BowXQXDpRZYmQvo4EAcr34x+a+gZ8kvbJaAbcnfd9ZX0UnSV5KIpGuXw=="
 }
