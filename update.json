@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":192,\"versionName\":\"0.1.192\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.192-192.apk\",\"size\":13886557,\"sha256\":\"342c9b5c384cbc04f8b81c017e6aca736f8d2fa6747f6a0bdcfa6a158b371fe9\",\"notes\":[\"桌面快捷方式「语音记账」点一下就能直接说话（之前只会打开首页，不会进入录音）\",\"桌面快捷方式补上了图标：记收入是 +、记支出是 −、看报表是柱状图，语音是小话筒\"],\"builtAt\":\"2026-12-08T08:03:07.999Z\"}",
-  "sig": "vqrbI61RMzZJn6zJOrVD9IGWoBoRj58V6gigO7clNhqBSMkncUZUl7pvZLtDyLsalUS21mA754Rg0ublSTaAGw=="
+  "payload": "{\"versionCode\":193,\"versionName\":\"0.1.193\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.193-193.apk\",\"size\":13892039,\"sha256\":\"882c9620761480ccd9620566c38b962d0bbe82495c4b088f077fd62f6930cdc3\",\"notes\":[\"桌面快捷方式「语音记账」改成直接进入全屏录音页：点一下就能说，说完就地出结果，不再经过首页\",\"关掉语音弹层后底部还挂着录音状态、要再按一次返回的问题\"],\"builtAt\":\"2026-12-08T09:38:56.415Z\"}",
+  "sig": "k+wVb4XOq8wyzXCNNlRjKpzaKVEyeXEl6nUghaUNIINkEMjKSN709/pBZJCRdKqI2k0JYGmWQh9J1CburHALIw=="
 }
