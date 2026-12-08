@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":188,\"versionName\":\"0.1.188\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.188-188.apk\",\"size\":13876250,\"sha256\":\"95363d6d4c6a3be33e31a148dfd155b1d17062604dc1ad2c02bdd82c75251ff8\",\"notes\":[\"分类多选里勾了一级，它的二级会一起打勾（只勾一部分时一级显示横杠），不会再出现\\\"看着像没导出二级\\\"的误会\",\"设置页点进二级页面再返回，这次真的回到原来的位置了（上一次的修复在真机上没生效）\"],\"builtAt\":\"2026-12-08T01:57:59.167Z\"}",
-  "sig": "rMHpGKJVdfVyEvV13OWCQgou5JyPXQG2cSAGrAiXkFIfoFJA176+mvLNus1p43n2I3XcRrRXFLVhNxDWEiFQ5g=="
+  "payload": "{\"versionCode\":189,\"versionName\":\"0.1.189\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.189-189.apk\",\"size\":13876086,\"sha256\":\"a214a1ce0032a55185a9e0ac145717c4a835e7fe1197fb715a0b4084be270ea1\",\"notes\":[\"设置页点进二级页面再返回，这次真的停在原来的位置了（前一版在真机上仍未生效）\",\"报表柱图右上角的切换图标与卡片标题对齐\",\"首页左上角菜单图标与右侧两个图标尺寸统一\",\"全 App 说明文字改写：去掉口语与比喻，统一为陈述句，篇幅普遍压缩（备份、预算、负债、周期、报表等）\"],\"builtAt\":\"2026-12-08T06:24:39.325Z\"}",
+  "sig": "h7W0TR7VwSy7w9h3eXbvKSYZIMf18tsDjGAE1s738f9TQufDLNnXuaaHG2wNk5T5cQ5vdWCfBcZz9l/NuLPFhg=="
 }
