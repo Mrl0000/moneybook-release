@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":195,\"versionName\":\"0.1.195\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.195-195.apk\",\"size\":13892711,\"sha256\":\"20cb2e04f8b2f506569e355f114320a71a133c25c4f507502903de1ff89d2f71\",\"notes\":[\"全屏语音页「说完了」一定会出结果：识别卡住时 12 秒后自动停下并提示，可点「重说」重来（入口：桌面长按 App 图标 → 语音记账）\"],\"builtAt\":\"2026-12-08T13:07:40.924Z\"}",
-  "sig": "XtMet++Oz1Yk0LnPCvS+zIn9f9ti/r1uJF6XTRhtOcqku4wKuCFFv/hyl1wV2cqSvUY0NyB0V60TB3guSSs4Ug=="
+  "payload": "{\"versionCode\":196,\"versionName\":\"0.1.196\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.196-196.apk\",\"size\":13893035,\"sha256\":\"5e83212a7f491c5d6bef0cf801e306d0e37ba16e2f1de14b0aa6b172f11fa933\",\"notes\":[\"全屏语音页「说完了」点下去没反应：麦克风没起来时现在会明说原因并提示点「重说」（入口：桌面长按 App 图标 → 语音记账）\"],\"builtAt\":\"2026-12-08T13:40:25.235Z\"}",
+  "sig": "VRhBSBCsKKD+9+B10AOv7A1ZoHeLmwksatAsPQq5FxG3nBVrthFi43kBq9/QdXdPUk65En1zbvCQSFAKbabhmQ=="
 }
