@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":190,\"versionName\":\"0.1.190\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.190-190.apk\",\"size\":13876162,\"sha256\":\"5f6db4fb885ab27e2eacdac96096099110d212a89e3ab9d3f95033ca8de7ac6b\",\"notes\":[\"设置页返回后停在原处：这次找到了真因（记忆变量放在每次进页面都会重置的位置），并用真实往返验证过\"],\"builtAt\":\"2026-12-08T06:54:27.974Z\"}",
-  "sig": "ohWTLI1vr9f4cQaEBMk3mY7D5m0F4jY2EOvIfczxzdJiuwQImIBOqCOkR3yrHgI7zyeLqJrAvJnckSFrUZibLA=="
+  "payload": "{\"versionCode\":191,\"versionName\":\"0.1.191\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.191-191.apk\",\"size\":13886461,\"sha256\":\"a139936c1e962f65ffa4d79e900d21a1517bab9eb6f3489abc43d60cb5b609a5\",\"notes\":[\"长按桌面图标可直接选择：语音记账 / 记收入 / 记支出 / 看报表 / 小部件\"],\"builtAt\":\"2026-12-08T07:32:24.236Z\"}",
+  "sig": "OeNimjqDCPEN1S8JkIE9StdA+266Kwsvpt4UM3iRJ7SJDMq4PHLRPX+4RjQdFnj2B3RUMkjQGovOM7qrnjxb/w=="
 }
