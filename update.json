@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":187,\"versionName\":\"0.1.187\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.187-187.apk\",\"size\":13875862,\"sha256\":\"7df5349d67a3d8d6422b63b58f4041c57229eccfbd93f257eb199f93f56ef843\",\"notes\":[\"导出范围的日期改用 App 里那张日期选择器（不再是系统原生日历），分类改成多选、一级二级都能选\",\"设置页里点进二级页面再返回，会回到原来滚动到的位置（以前会跳回顶部）\"],\"builtAt\":\"2026-12-07T11:00:55.496Z\"}",
-  "sig": "XeidLshSLVnzErTmirqlds/bmj1tAHU3sBKywkZSuGS0UeqQgTOy64LcPMs4WjnXuYg2mCwff2OlvAD6Dom5iw=="
+  "payload": "{\"versionCode\":188,\"versionName\":\"0.1.188\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.188-188.apk\",\"size\":13876250,\"sha256\":\"95363d6d4c6a3be33e31a148dfd155b1d17062604dc1ad2c02bdd82c75251ff8\",\"notes\":[\"分类多选里勾了一级，它的二级会一起打勾（只勾一部分时一级显示横杠），不会再出现\\\"看着像没导出二级\\\"的误会\",\"设置页点进二级页面再返回，这次真的回到原来的位置了（上一次的修复在真机上没生效）\"],\"builtAt\":\"2026-12-08T01:57:59.167Z\"}",
+  "sig": "rMHpGKJVdfVyEvV13OWCQgou5JyPXQG2cSAGrAiXkFIfoFJA176+mvLNus1p43n2I3XcRrRXFLVhNxDWEiFQ5g=="
 }
