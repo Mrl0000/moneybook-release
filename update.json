@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":191,\"versionName\":\"0.1.191\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.191-191.apk\",\"size\":13886461,\"sha256\":\"a139936c1e962f65ffa4d79e900d21a1517bab9eb6f3489abc43d60cb5b609a5\",\"notes\":[\"长按桌面图标可直接选择：语音记账 / 记收入 / 记支出 / 看报表 / 小部件\"],\"builtAt\":\"2026-12-08T07:32:24.236Z\"}",
-  "sig": "OeNimjqDCPEN1S8JkIE9StdA+266Kwsvpt4UM3iRJ7SJDMq4PHLRPX+4RjQdFnj2B3RUMkjQGovOM7qrnjxb/w=="
+  "payload": "{\"versionCode\":192,\"versionName\":\"0.1.192\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.192-192.apk\",\"size\":13886557,\"sha256\":\"342c9b5c384cbc04f8b81c017e6aca736f8d2fa6747f6a0bdcfa6a158b371fe9\",\"notes\":[\"桌面快捷方式「语音记账」点一下就能直接说话（之前只会打开首页，不会进入录音）\",\"桌面快捷方式补上了图标：记收入是 +、记支出是 −、看报表是柱状图，语音是小话筒\"],\"builtAt\":\"2026-12-08T08:03:07.999Z\"}",
+  "sig": "vqrbI61RMzZJn6zJOrVD9IGWoBoRj58V6gigO7clNhqBSMkncUZUl7pvZLtDyLsalUS21mA754Rg0ublSTaAGw=="
 }
