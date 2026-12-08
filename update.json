@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":196,\"versionName\":\"0.1.196\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.196-196.apk\",\"size\":13893035,\"sha256\":\"5e83212a7f491c5d6bef0cf801e306d0e37ba16e2f1de14b0aa6b172f11fa933\",\"notes\":[\"全屏语音页「说完了」点下去没反应：麦克风没起来时现在会明说原因并提示点「重说」（入口：桌面长按 App 图标 → 语音记账）\"],\"builtAt\":\"2026-12-08T13:40:25.235Z\"}",
-  "sig": "VRhBSBCsKKD+9+B10AOv7A1ZoHeLmwksatAsPQq5FxG3nBVrthFi43kBq9/QdXdPUk65En1zbvCQSFAKbabhmQ=="
+  "payload": "{\"versionCode\":197,\"versionName\":\"0.1.197\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.197-197.apk\",\"size\":13893227,\"sha256\":\"609aeeb8a49dc64d64c5f854d9aff9710bcb5ed6584c608759ecc06ee34c0a39\",\"notes\":[\"点桌面「语音记账」直接进录音页，不再先闪一下首页和底部弹窗（入口：桌面长按 App 图标 → 语音记账）\",\"录音没起来时会直接说明，不再一直显示「正在录音」让用户白说话\",\"这一句没送出去时自动重新开始录音，不用再去找按钮\"],\"builtAt\":\"2026-12-08T14:08:09.198Z\"}",
+  "sig": "N4EzjqrqpwqJR/mL8TaGdm3fgI1UAK1Gkkkw83X8sK6iIHloxklBfOJJRsbn7w5ptA5CnBMdM2gN5jC/MidxOA=="
 }
