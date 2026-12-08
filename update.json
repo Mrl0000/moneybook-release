@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":189,\"versionName\":\"0.1.189\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.189-189.apk\",\"size\":13876086,\"sha256\":\"a214a1ce0032a55185a9e0ac145717c4a835e7fe1197fb715a0b4084be270ea1\",\"notes\":[\"设置页点进二级页面再返回，这次真的停在原来的位置了（前一版在真机上仍未生效）\",\"报表柱图右上角的切换图标与卡片标题对齐\",\"首页左上角菜单图标与右侧两个图标尺寸统一\",\"全 App 说明文字改写：去掉口语与比喻，统一为陈述句，篇幅普遍压缩（备份、预算、负债、周期、报表等）\"],\"builtAt\":\"2026-12-08T06:24:39.325Z\"}",
-  "sig": "h7W0TR7VwSy7w9h3eXbvKSYZIMf18tsDjGAE1s738f9TQufDLNnXuaaHG2wNk5T5cQ5vdWCfBcZz9l/NuLPFhg=="
+  "payload": "{\"versionCode\":190,\"versionName\":\"0.1.190\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.190-190.apk\",\"size\":13876162,\"sha256\":\"5f6db4fb885ab27e2eacdac96096099110d212a89e3ab9d3f95033ca8de7ac6b\",\"notes\":[\"设置页返回后停在原处：这次找到了真因（记忆变量放在每次进页面都会重置的位置），并用真实往返验证过\"],\"builtAt\":\"2026-12-08T06:54:27.974Z\"}",
+  "sig": "ohWTLI1vr9f4cQaEBMk3mY7D5m0F4jY2EOvIfczxzdJiuwQImIBOqCOkR3yrHgI7zyeLqJrAvJnckSFrUZibLA=="
 }
