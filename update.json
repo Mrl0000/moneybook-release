@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":200,\"versionName\":\"0.1.200\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.200-200.apk\",\"size\":13912637,\"sha256\":\"667db69170d647a16b3b96016ec414938e63b40315fa9e8ea10bef75925d94ba\",\"notes\":[\"语音记账能听懂的日常说法多了很多：馒头、包子、西瓜、排骨、猫粮猫砂、洗衣液、绘本这类具体东西，说到就能自动对好分类\",\"说话中间夹了口语词也认得：「剪了个头发」「买了包烟」「手机没话费了」都能正确归类\",\"会参照历史记账习惯补分类：某个词此前一直记在某个分类下，下次说到它就直接沿用\"],\"builtAt\":\"2026-12-10T02:32:15.840Z\"}",
-  "sig": "w6NXUcuxGDSvyWTJBAi1O+ieGmQa4bI3q6iIKA53tphtuWR6fewbW0+jiJs2DCSKmMiNxBDucfCFwEtzVMT7YQ=="
+  "payload": "{\"versionCode\":201,\"versionName\":\"0.1.201\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.201-201.apk\",\"size\":13916501,\"sha256\":\"3a9ae368060b1ebd4ddfbd9c7586095a429932501575491c5567e891df73aaae\",\"notes\":[\"备注不再只剩半截：「买馒头两元」「买了小面包花了5块」「今天中午吃的大米饭花了15」这类说法，备注会清干净而不是留下「买」「小」「中午吃的大」\",\"「早上喝了个豆浆」「给小狗打了疫苗」中的时辰词与量词一并清掉，动宾结构中间的名词（小狗、妈妈）仍然留在备注里\",\"分类叫法不同也能对上：「吃饭」对餐饮、「水电费」对水电、「日用品」对日用，自己起的分类名不必与默认名称一致\",\"补了数码、教材、母婴、主食、牙科、订阅、账单、人情往来等常见说法的归类\"],\"builtAt\":\"2026-12-10T06:51:08.351Z\"}",
+  "sig": "z+YAyVJ3hAGi2VoWHogxly83tizpF1ibwJusYoPex/PXjiW2sr3vyiMiqi2/5f6qTVIWJ1s0HYPtv8DPaKVEMA=="
 }
