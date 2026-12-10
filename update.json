@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":198,\"versionName\":\"0.1.198\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.198-198.apk\",\"size\":13992920,\"sha256\":\"3f3651caf27d2b18c43820a0977a315c8e84cb42679ffc91c56746c4b445734d\",\"notes\":[\"点桌面「语音记账」后直接就是录音页，首页不再先闪一下再切走（入口：桌面长按 App 图标 → 语音记账）\",\"说完一句话点「说完了」第一次就会开始识别，不用再说第二遍、再点第二次\",\"麦克风没起来时会说清是哪一种（没给录音权限 / 被别的应用占着 / 麦克风没出声），并且自己重来一次\",\"识别结果页的「重说」和「记这一笔」现在一样宽、左右并排，不再把「重说」挤成一条缝\"],\"builtAt\":\"2026-12-08T14:44:34.690Z\"}",
-  "sig": "7uD85DCES/jAyiyoLrUjK4BrATX6Hjh65b9eoFNBIgRfzl4iBcQx/6SHa/zUF9Zp1DZwoUeoyWAxCcC8aViZhQ=="
+  "payload": "{\"versionCode\":199,\"versionName\":\"0.1.199\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.199-199.apk\",\"size\":13912621,\"sha256\":\"170e96a7079a267b24084e9d8932404da8712906ec0080d0744ff1ca11832aef\",\"notes\":[\"语音记账能听懂的日常说法多了很多：馒头、包子、西瓜、排骨、猫粮猫砂、洗衣液、绘本这类具体东西，说到就能自动对好分类\",\"说话中间夹了口语词也认得：「剪了个头发」「买了包烟」「手机没话费了」都能正确归类\",\"会照你以前的记账习惯补分类：某个词你以前一直记在某个分类下，下次说到它就直接沿用\"],\"builtAt\":\"2026-12-10T02:24:41.158Z\"}",
+  "sig": "wQCN+D+pO5CUgcDvbT4+v8Xqvvw0XIikkkYhwx03ft1n+P4nOqi5jO+Pm5B75mz93JpV33qQGr3IprvNND4tGg=="
 }
