@@ -1,4 +1,4 @@
 {
-  "payload": "{\"versionCode\":199,\"versionName\":\"0.1.199\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.199-199.apk\",\"size\":13912621,\"sha256\":\"170e96a7079a267b24084e9d8932404da8712906ec0080d0744ff1ca11832aef\",\"notes\":[\"语音记账能听懂的日常说法多了很多：馒头、包子、西瓜、排骨、猫粮猫砂、洗衣液、绘本这类具体东西，说到就能自动对好分类\",\"说话中间夹了口语词也认得：「剪了个头发」「买了包烟」「手机没话费了」都能正确归类\",\"会照你以前的记账习惯补分类：某个词你以前一直记在某个分类下，下次说到它就直接沿用\"],\"builtAt\":\"2026-12-10T02:24:41.158Z\"}",
-  "sig": "wQCN+D+pO5CUgcDvbT4+v8Xqvvw0XIikkkYhwx03ft1n+P4nOqi5jO+Pm5B75mz93JpV33qQGr3IprvNND4tGg=="
+  "payload": "{\"versionCode\":200,\"versionName\":\"0.1.200\",\"apkUrl\":\"https://raw.githubusercontent.com/Mrl0000/moneybook-release/main/apk/moneybook-0.1.200-200.apk\",\"size\":13912637,\"sha256\":\"667db69170d647a16b3b96016ec414938e63b40315fa9e8ea10bef75925d94ba\",\"notes\":[\"语音记账能听懂的日常说法多了很多：馒头、包子、西瓜、排骨、猫粮猫砂、洗衣液、绘本这类具体东西，说到就能自动对好分类\",\"说话中间夹了口语词也认得：「剪了个头发」「买了包烟」「手机没话费了」都能正确归类\",\"会参照历史记账习惯补分类：某个词此前一直记在某个分类下，下次说到它就直接沿用\"],\"builtAt\":\"2026-12-10T02:32:15.840Z\"}",
+  "sig": "w6NXUcuxGDSvyWTJBAi1O+ieGmQa4bI3q6iIKA53tphtuWR6fewbW0+jiJs2DCSKmMiNxBDucfCFwEtzVMT7YQ=="
 }
